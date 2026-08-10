@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Laundry | Maytag Laundry Raleigh</title>
+  <meta name="description" content="Muddy to fresh — Maytag cleans pet beds, bedding, and more. Drop off in store or ask about pickup and delivery in Raleigh, NC." />
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml" />
+  <script src="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1"></script>
+  <style>
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("./plus-jakarta-sans-v12-latin/plus-jakarta-sans-v12-latin-regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("./plus-jakarta-sans-v12-latin/plus-jakarta-sans-v12-latin-500.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("./plus-jakarta-sans-v12-latin/plus-jakarta-sans-v12-latin-600.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("./plus-jakarta-sans-v12-latin/plus-jakarta-sans-v12-latin-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("./plus-jakarta-sans-v12-latin/plus-jakarta-sans-v12-latin-800.woff2") format("woff2");
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Archivo";
+      src: url("./assets/fonts/Archivo-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-stretch: 62% 125%;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --brand: #00bfb3;
+      --brand-hover: #00a89d;
+      --btn-height: 56px;
+      --btn-radius: 4px;
+      --btn-width-desktop: 200px;
+      --rail: 1200px;
+      --header-h: 80px;
+      --font: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--black);
+      background: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img, video { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.2; text-wrap: balance; }
+    p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    /* Mobile: balance short lines + reduce orphaned last words */
+    @media (max-width: 767px) {
+      h1, h2, h3, h4,
+      .eyebrow,
+      .label,
+      .section-header p,
+      .audience-copy h3,
+      .audience-copy p,
+      .hero-copy p,
+      .card-body h3,
+      .card-body p,
+      .addons-card > p,
+      .info-panel p,
+      .quote-card > p,
+      .quote-card h3,
+      .closing-content h2,
+      .closing-content p,
+      .trust-point h3,
+      .trust-point p,
+      .faq-trigger,
+      .faq-panel {
+        text-wrap: balance;
+      }
+      p,
+      .faq-panel,
+      .addons-list li,
+      .handle-list li,
+      .checklist li {
+        text-wrap: pretty;
+      }
+    }
+
+    .rail {
+      width: 100%;
+      max-width: var(--rail);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+    @media (min-width: 640px) {
+      .rail { padding-inline: 24px; }
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* —— Buttons (from maytag-website buttons.css) —— */
+    .btn-primary,
+    .btn-secondary {
+      box-sizing: border-box;
+      display: inline-flex;
+      height: var(--btn-height);
+      min-height: var(--btn-height);
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--btn-radius);
+      border: 1px solid transparent;
+      padding: 0 1rem;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+      transition: color 150ms, background-color 150ms, border-color 150ms, box-shadow 150ms;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--brand-hover); }
+    .btn-secondary {
+      background: #fff;
+      border-color: var(--gray-300);
+      color: var(--gray-800);
+    }
+    .btn-secondary:hover {
+      border-color: var(--brand);
+      background: var(--brand);
+      color: #fff;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+    .btn-primary:focus-visible,
+    .btn-secondary:focus-visible,
+    .header-btn:focus-visible,
+    .lang-btn:focus-visible,
+    .mobile-call:focus-visible,
+    .faq-trigger:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--brand);
+    }
+    @media (min-width: 1024px) {
+      .btn-primary,
+      .btn-secondary {
+        width: var(--btn-width-desktop) !important;
+        min-width: var(--btn-width-desktop) !important;
+        max-width: var(--btn-width-desktop) !important;
+      }
+    }
+    .btn-full { width: 100%; }
+    .btn-service-card-cta {
+      box-sizing: border-box;
+      display: inline-flex;
+      width: 100%;
+      height: var(--btn-height);
+      min-height: var(--btn-height);
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--btn-radius);
+      border: 1px solid transparent;
+      background: var(--brand);
+      padding: 0 1rem;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+      transition: color 150ms, background-color 150ms, border-color 150ms, box-shadow 150ms;
+    }
+    .btn-service-card-cta:hover { background: var(--brand-hover); }
+    @media (min-width: 768px) {
+      .btn-service-card-cta {
+        border-color: var(--gray-300);
+        background: #fff;
+        color: var(--gray-800);
+      }
+      .btn-service-card-cta:hover {
+        background: #fff;
+        border-color: var(--gray-300);
+        color: var(--gray-800);
+      }
+    }
+    @media (min-width: 1024px) {
+      .group:hover .btn-service-card-cta {
+        border-color: var(--brand);
+        background: var(--brand);
+        color: #fff;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+      }
+    }
+
+    /* —— Media placeholders —— */
+    .media-slot {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #e8f7f6 0%, #d5efed 50%, #c5e8e5 100%);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      min-height: 180px;
+      color: var(--gray-700);
+    }
+    .media-slot img,
+    .media-slot video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .media-slot .slot-label {
+      position: relative;
+      z-index: 1;
+      padding: 14px 16px;
+      border: 1.5px dashed color-mix(in srgb, var(--brand) 50%, white);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.78);
+      font-size: 0.8rem;
+      font-weight: 600;
+      max-width: 90%;
+      pointer-events: none;
+    }
+    .media-slot.has-media .slot-label { display: none; }
+
+    /* —— Sticky header (mounted from js/header.js) —— */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .site-nav {
+      position: relative;
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+      color: var(--black);
+    }
+    .nav-bar {
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .logo img {
+      height: 48px;
+      width: auto;
+    }
+    @media (max-width: 767px) {
+      .logo img {
+        height: 36px; /* 75% of 48px */
+      }
+    }
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 32px;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 0;
+      padding-right: 8px;
+    }
+    .header-nav-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--black);
+      white-space: nowrap;
+      transition: color 150ms;
+    }
+    .header-nav-link:hover { color: var(--brand); }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      justify-content: flex-end;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--gray-300);
+      background: var(--gray-50);
+      border-radius: 999px;
+      padding: 2px;
+      transition: border-color 150ms, background 150ms;
+    }
+    .lang-toggle:hover {
+      border-color: var(--brand);
+      background: var(--white);
+    }
+    .lang-btn {
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 999px;
+      color: var(--gray-700);
+      transition: color 150ms, background 150ms;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--brand);
+      color: #fff;
+    }
+    .header-btn {
+      display: inline-flex;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 800;
+      transition: color 150ms, background 150ms, border-color 150ms;
+      white-space: nowrap;
+    }
+    .header-btn-outline {
+      border: 1px solid var(--gray-300);
+      background: #fff;
+      color: var(--gray-800);
+    }
+    .header-btn-outline:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .header-btn-solid {
+      background: var(--brand);
+      color: #fff;
+    }
+    .header-btn-solid:hover { background: var(--brand-hover); }
+    .mobile-call {
+      display: inline-flex;
+      height: 44px;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 4px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 800;
+      transition: background 150ms;
+    }
+    .mobile-call:hover { background: var(--brand-hover); }
+    .mobile-call svg { width: 16px; height: 16px; }
+    .icon-btn {
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--black);
+    }
+    .icon-btn:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--brand);
+    }
+    .mobile-nav {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-bottom: 1px solid var(--gray-200);
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: max-height 300ms ease, opacity 300ms ease;
+    }
+    .mobile-nav.open {
+      max-height: 20rem;
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .mobile-nav-inner {
+      padding: 8px 16px 16px;
+      display: grid;
+    }
+    .mobile-nav-link {
+      display: block;
+      padding: 12px 0;
+      font-weight: 600;
+      border-bottom: 1px solid var(--gray-100);
+      transition: color 150ms;
+    }
+    .mobile-nav-link:last-child { border-bottom: 0; }
+    .mobile-nav-link:hover { color: var(--brand); }
+    .header-call-desktop,
+    .header-schedule-desktop { display: none; }
+    @media (min-width: 900px) {
+      .header-nav { display: flex; }
+      .menu-toggle { display: none; }
+    }
+    @media (min-width: 768px) {
+      .header-call-desktop,
+      .header-schedule-desktop { display: inline-flex; }
+      .mobile-call { display: none; }
+      .header-actions { gap: 12px; }
+    }
+    @media (min-width: 1100px) {
+      .header-nav { gap: 40px; }
+      .header-nav-link { font-size: 0.95rem; }
+    }
+
+    /* —— Hero (centered Archivo layout) —— */
+    .hero {
+      position: relative;
+      min-height: min(92vh, 860px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      color: #fff;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
+    .hero-media .media-slot {
+      position: absolute;
+      inset: 0;
+      min-height: 100%;
+    }
+    .hero-media .media-slot img,
+    .hero-media .media-slot video {
+      object-position: center center;
+    }
+    /* Soft full-frame dim + stronger black wash under the bottom copy */
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: rgba(0, 0, 0, 0.18);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: min(68%, 560px);
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.55) 38%,
+        rgba(0, 0, 0, 0.82) 100%
+      );
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(720px, calc(100% - 40px));
+      margin-inline: auto;
+      margin-top: auto;
+      padding: 48px 0 64px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      background: #f5e04a;
+      color: #111;
+      font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+    .hero h1 {
+      margin: 0;
+      font-family: "Archivo", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(2.6rem, 6.5vw, 4.75rem);
+      font-weight: 800;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    .hero .subtitle {
+      margin: 22px auto 0;
+      max-width: 34rem;
+      font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(1rem, 1.6vw, 1.15rem);
+      font-weight: 500;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.95);
+      text-wrap: balance;
+    }
+    .hero-cta {
+      display: inline-flex;
+      height: 56px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 28px;
+      width: fit-content;
+      max-width: none;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      background: var(--brand);
+      padding: 0 1.75rem;
+      font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      white-space: nowrap;
+      transition: background 150ms;
+    }
+    .hero-cta:hover { background: var(--brand-hover); }
+    @media (max-width: 640px) {
+      .hero {
+        min-height: min(88vh, 720px);
+      }
+      .hero::after {
+        height: min(78%, 520px);
+      }
+      .hero-content {
+        width: min(100% - 32px, 560px);
+        padding: 32px 0 40px;
+      }
+      .hero h1 {
+        font-size: clamp(2.35rem, 11vw, 3.1rem);
+      }
+    }
+
+    /* —— Sections —— */
+    .section {
+      padding: 64px 0;
+    }
+    @media (min-width: 640px) {
+      .section { padding: 80px 0; }
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .section-header h2 {
+      font-size: clamp(1.875rem, 3vw, 2.25rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .section-header p {
+      color: var(--gray-600);
+      max-width: 42rem;
+      margin-inline: auto;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gray-600);
+    }
+    .scroll-mt,
+    #how-it-works,
+    #pricing,
+    #contact,
+    #faq {
+      scroll-margin-top: 6.5rem;
+    }
+
+    /* Cards */
+    .card {
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid var(--gray-200);
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      transition: border-color 150ms, box-shadow 150ms;
+    }
+    .card.hoverable:hover {
+      border-color: var(--brand);
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    }
+    .card .media-slot {
+      height: 255px;
+      min-height: 0;
+    }
+    .card-body { padding: 32px 40px; }
+    .card-body .price {
+      display: block;
+      margin-bottom: 24px;
+      font-size: 1.875rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .card-body h3 {
+      margin-bottom: 8px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--gray-700);
+    }
+    .card-body p {
+      font-size: 0.875rem;
+      line-height: 1.625;
+      color: var(--gray-600);
+    }
+
+    .audience-grid {
+      display: grid;
+      gap: 40px;
+    }
+    @media (min-width: 960px) {
+      .audience-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 48px;
+        align-items: center;
+      }
+    }
+    .audience-feature {
+      display: grid;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (min-width: 560px) {
+      .audience-feature {
+        grid-template-columns: minmax(140px, 0.95fr) 1.15fr;
+        gap: 22px 24px;
+      }
+    }
+    .audience-media {
+      margin: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+      background: var(--gray-100);
+      aspect-ratio: 3 / 4;
+    }
+    .audience-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .audience-copy .label {
+      color: var(--brand);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .audience-copy h3 {
+      margin: 0 0 10px;
+      font-size: clamp(1.25rem, 2vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #111;
+    }
+    .audience-copy p {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      color: var(--gray-600);
+      max-width: 28rem;
+    }
+
+    .home-items {
+      --home-yellow: #f9e98e;
+      background: var(--home-yellow);
+      color: #111;
+    }
+    .home-items .section-header {
+      max-width: 48rem;
+      margin-inline: auto;
+      margin-bottom: 40px;
+    }
+    .home-items .section-header h2 {
+      font-family: "Archivo", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #111;
+      margin-bottom: 16px;
+    }
+    .home-items .section-header > p:not(.eyebrow) {
+      color: #1a1a1a;
+      max-width: 40rem;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .home-items .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--brand);
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      margin-bottom: 16px;
+    }
+    .home-items .eyebrow svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .icon-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px 20px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    @media (min-width: 768px) {
+      .icon-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .icon-item {
+      display: grid;
+      gap: 14px;
+      justify-items: center;
+      text-align: center;
+      color: #111;
+    }
+    .icon-item-img {
+      width: auto;
+      height: 72px;
+      max-width: 140px;
+      object-fit: contain;
+      display: block;
+    }
+    .icon-item span {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #111;
+    }
+
+    #pricing {
+      background: #eef6f8;
+    }
+    .pricing-grid {
+      display: grid;
+      gap: 24px;
+      max-width: 72rem;
+      margin-inline: auto;
+      align-items: stretch;
+    }
+    @media (min-width: 900px) {
+      .pricing-grid { grid-template-columns: 1fr 1fr 1fr; gap: 28px; }
+    }
+    .pricing-card .card-body {
+      padding: 24px 28px 28px;
+    }
+    .pricing-card .card-body .price {
+      margin-bottom: 8px;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #111;
+    }
+    .pricing-card .card-body h3 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111;
+    }
+    .pricing-card .card-body p {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--gray-600);
+    }
+    .pricing-card .media-slot {
+      height: 220px;
+    }
+    .addons-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 28px 26px;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid var(--gray-200);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+    }
+    .addons-card > p {
+      color: var(--gray-700);
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .addons-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .addons-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--gray-200);
+      font-size: 0.95rem;
+      color: var(--gray-800);
+    }
+    .addons-list li:last-child { border-bottom: 0; }
+    .addons-list .addon-price {
+      font-weight: 800;
+      color: #111;
+      white-space: nowrap;
+    }
+    .pricing-cta {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .business {
+      --biz-yellow: #f5e04a;
+      background: #0c9284;
+      color: #fff;
+    }
+    .business .section-header {
+      max-width: 48rem;
+      margin-inline: auto;
+      margin-bottom: 40px;
+    }
+    .business .section-header h2 {
+      color: #fff;
+      font-family: "Archivo", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .business .section-header > p:not(.eyebrow) {
+      color: rgba(255, 255, 255, 0.94);
+      max-width: 40rem;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .business .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--biz-yellow);
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      margin-bottom: 16px;
+    }
+    .business .eyebrow svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .business-bottom {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) {
+      .business-bottom {
+        grid-template-columns: 1.05fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+    }
+    .business-aside {
+      display: grid;
+      gap: 32px;
+      align-content: start;
+    }
+    .biz-icons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 22px 18px;
+      margin: 0;
+      max-width: none;
+    }
+    .biz-icon {
+      display: grid;
+      gap: 12px;
+      justify-items: center;
+      text-align: center;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #fff;
+      /* 3-up row; last two center as a 2-up row */
+      width: calc((100% - 36px) / 3);
+      max-width: 180px;
+    }
+    .biz-icon-img {
+      width: auto;
+      height: 88px;
+      max-width: 130px;
+      object-fit: contain;
+      display: block;
+      margin-inline: auto;
+    }
+    @media (min-width: 1024px) {
+      .biz-icon {
+        font-size: 0.92rem;
+        max-width: 170px;
+      }
+      .biz-icon-img {
+        height: 96px;
+        max-width: 140px;
+      }
+    }
+    .info-panels { display: none; }
+    @media (min-width: 768px) {
+      .info-panels { display: grid; gap: 28px; }
+    }
+    .info-panel h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+    .handle-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px 28px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    @media (min-width: 520px) {
+      .handle-list { grid-template-columns: 1fr 1fr; }
+    }
+    .handle-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.96);
+    }
+    .handle-list li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      margin-top: 5px;
+      border-radius: 2px;
+      background: var(--biz-yellow);
+      flex-shrink: 0;
+    }
+    .info-panel p {
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 0.98rem;
+      line-height: 1.55;
+      max-width: 36rem;
+    }
+    .quote-card {
+      background: #fff;
+      color: var(--black);
+      border-radius: 12px;
+      border: 0;
+      padding: 28px 26px 26px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+      overflow: visible;
+    }
+    .quote-card h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #111;
+    }
+    .quote-card > p {
+      color: var(--gray-600);
+      font-size: 0.95rem;
+      margin-bottom: 22px;
+      line-height: 1.45;
+    }
+    .form-grid { display: grid; gap: 14px; }
+    .form-row {
+      display: grid;
+      gap: 14px;
+    }
+    @media (min-width: 640px) {
+      .form-row { grid-template-columns: 1fr 1fr; }
+    }
+    .field-group {
+      display: grid;
+      gap: 6px;
+    }
+    .field-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gray-600);
+    }
+    .field-label.is-required::after {
+      content: " *";
+      color: #b42318;
+      font-weight: 800;
+    }
+    textarea.field {
+      min-height: 110px;
+      resize: vertical;
+      line-height: 1.45;
+    }
+    .field {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--gray-300);
+      border-radius: 4px;
+      background: #fff;
+      transition: border-color 150ms;
+      font-size: 0.95rem;
+    }
+    .field:focus {
+      outline: none;
+      border-color: var(--brand);
+    }
+    .field::placeholder { color: var(--gray-400); }
+
+    .combo {
+      position: relative;
+    }
+    .combo-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      cursor: pointer;
+      font-weight: 700;
+      color: #111;
+    }
+    .combo-trigger .combo-value.is-placeholder {
+      color: var(--gray-400);
+      font-weight: 500;
+    }
+    .combo-caret {
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #111;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+    .combo-caret .ph-caret-up { display: none; }
+    .combo.is-open .combo-caret .ph-caret-down { display: none; }
+    .combo.is-open .combo-caret .ph-caret-up { display: inline-block; }
+    .combo-trigger:focus-visible {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--brand);
+    }
+    .combo-panel {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background: #fff;
+      border: 1px solid var(--gray-300);
+      border-radius: 6px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+    .combo-panel[hidden] { display: none; }
+    .combo-option {
+      display: block;
+      width: 100%;
+      padding: 12px 14px;
+      text-align: left;
+      font-weight: 700;
+      color: #111;
+      background: #fff;
+      border: 0;
+      border-bottom: 1px solid var(--gray-200);
+      cursor: pointer;
+    }
+    .combo-option:hover,
+    .combo-option:focus-visible,
+    .combo-option[aria-selected="true"] {
+      background: color-mix(in srgb, var(--brand) 8%, white);
+      outline: none;
+    }
+    .combo-add {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 10px 12px 12px;
+      padding: 0 10px 0 12px;
+      border: 1px solid var(--gray-300);
+      border-radius: 4px;
+      background: #fff;
+    }
+    .combo-add input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: transparent;
+      padding: 10px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      outline: none;
+    }
+    .combo-add input::placeholder { color: var(--gray-400); }
+    .combo-add-btn {
+      flex-shrink: 0;
+      padding: 8px 4px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--brand);
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+    }
+    .combo-add-btn:hover { color: var(--brand-hover); }
+    .hooman-check {
+      display: grid;
+      gap: 8px;
+    }
+    .hooman-btn {
+      --hooman-yellow-light: #f9e98e;
+      --hooman-yellow-dark: #e6c84a;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 16px;
+      border: 1.5px solid #e0c85a;
+      border-radius: 4px;
+      background: var(--hooman-yellow-light);
+      color: #111;
+      font-size: 0.95rem;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+      touch-action: none;
+      transition: border-color 150ms, color 150ms, background 150ms;
+    }
+    .hooman-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: var(--hooman-progress, 0%);
+      background: var(--hooman-yellow-dark);
+      transition: width 50ms linear;
+      z-index: 0;
+    }
+    .hooman-btn > span {
+      position: relative;
+      z-index: 1;
+    }
+    .hooman-btn:hover:not(.is-verified) {
+      border-color: #d4b63f;
+    }
+    .hooman-btn.is-holding {
+      border-color: #d4b63f;
+      color: #111;
+    }
+    .hooman-btn.is-verified {
+      border-color: #d4b63f;
+      background: var(--hooman-yellow-dark);
+      color: #111;
+      cursor: default;
+    }
+    .hooman-btn.is-verified::before {
+      width: 100%;
+      background: transparent;
+    }
+    .hooman-hint {
+      font-size: 0.8rem;
+      color: var(--gray-600);
+      line-height: 1.35;
+    }
+    .hooman-hint.is-error { color: #b42318; }
+    .form-status {
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0;
+    }
+    .form-status.is-error { color: #b42318; }
+    .form-status.is-success { color: #0a7a4b; }
+    .form-status[hidden] { display: none !important; }
+    .quote-card .btn-primary {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: none !important;
+      margin-top: 4px;
+    }
+    .quote-card .btn-primary:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .trust {
+      display: none;
+    }
+    @media (min-width: 768px) {
+      .trust { display: block; }
+    }
+    .trust .section-header {
+      margin-bottom: 40px;
+    }
+    .trust .eyebrow {
+      color: var(--brand);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      margin-bottom: 16px;
+    }
+    .trust .section-header h2 {
+      font-family: "Archivo", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--black);
+      margin-bottom: 0;
+    }
+    .trust-grid {
+      display: grid;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 900px) {
+      .trust-grid { grid-template-columns: 1.05fr 0.95fr; }
+    }
+    .trust-points { display: grid; gap: 16px; }
+    .trust-point {
+      padding: 20px 22px;
+      border-radius: 8px;
+      background: var(--gray-50);
+      border: 1px solid var(--gray-200);
+    }
+    .trust-point h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .trust-point p {
+      color: var(--gray-600);
+      font-size: 0.95rem;
+    }
+    .checklist {
+      margin-top: 8px;
+      display: grid;
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .checklist { grid-template-columns: 1fr 1fr; }
+    }
+    .checklist li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .check {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--brand) 12%, white);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .check svg { width: 12px; height: 12px; }
+    .trust-media .media-slot {
+      border-radius: 8px;
+      aspect-ratio: 4 / 5;
+      min-height: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    @media (max-width: 899px) {
+      .trust-media .media-slot { aspect-ratio: 16 / 11; }
+    }
+
+    .faq { background: var(--gray-50); }
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .faq-item { border-bottom: 1px solid var(--gray-200); }
+    .faq-item:last-child { border-bottom: 0; }
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: color 150ms;
+    }
+    .faq-trigger:hover { color: var(--brand); }
+    .faq-icon {
+      color: var(--brand);
+      transition: transform 200ms;
+      flex-shrink: 0;
+    }
+    .faq-item[open] .faq-icon { transform: rotate(180deg); }
+    .faq-panel {
+      padding: 0 24px 20px;
+      color: var(--gray-600);
+      max-width: 680px;
+    }
+
+    .closing {
+      position: relative;
+      min-height: min(72vh, 560px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .closing-media {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
+    .closing-media .media-slot {
+      position: absolute;
+      inset: 0;
+      min-height: 100%;
+    }
+    .closing-media .media-slot img {
+      object-position: center 40%;
+    }
+    /* Black wash over the image: top 0 → bottom 100% */
+    .closing::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.45) 45%,
+        rgba(0, 0, 0, 1) 100%
+      );
+      pointer-events: none;
+    }
+    .closing-content {
+      position: relative;
+      z-index: 2;
+      width: min(640px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: transparent;
+    }
+    .closing h2 {
+      font-family: "Archivo", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+    .closing p {
+      color: rgba(255, 255, 255, 0.94);
+      margin: 0 auto 28px;
+      max-width: 32rem;
+      font-size: clamp(0.98rem, 1.5vw, 1.1rem);
+      font-weight: 500;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+    .closing .btn-primary {
+      background: #fff;
+      color: var(--brand);
+      border-color: #fff;
+      width: auto;
+      min-width: 200px;
+    }
+    .closing .btn-primary:hover {
+      background: var(--gray-100);
+      color: var(--brand-hover);
+    }
+    @media (max-width: 640px) {
+      .closing {
+        min-height: min(78vh, 640px);
+      }
+      .closing-content {
+        width: min(100% - 32px, 560px);
+        padding: 40px 0 56px;
+      }
+      .closing .btn-primary {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+
+    /* —— Footer —— */
+    .site-footer {
+      background: #000;
+      color: #fff;
+      border-top: 1px solid var(--gray-800);
+      padding: 48px 0;
+    }
+    .footer-grid {
+      display: grid;
+      gap: 32px;
+    }
+    @media (min-width: 640px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1024px) {
+      .footer-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .footer-logo img { height: 64px; width: auto; margin-bottom: 16px; }
+    .footer-tagline {
+      color: var(--gray-400);
+      font-size: 0.875rem;
+      margin-bottom: 16px;
+    }
+    .social {
+      display: inline-flex;
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--gray-800);
+      color: var(--gray-400);
+      transition: background 150ms, color 150ms;
+    }
+    .social:hover {
+      background: var(--brand);
+      color: #fff;
+    }
+    .footer-col h3 {
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .footer-col ul { display: grid; gap: 8px; }
+    .footer-col a,
+    .footer-col li {
+      color: var(--gray-400);
+      font-size: 0.875rem;
+    }
+    .footer-col a:hover { color: var(--brand); }
+    .footer-col li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .footer-col svg {
+      color: var(--brand);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .footer-bottom {
+      margin-top: 32px;
+      padding-top: 32px;
+      border-top: 1px solid var(--gray-800);
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--gray-400);
+    }
+    .footer-bottom a:hover { color: var(--brand); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="top">
+    <!-- Hero: centered Archivo layout -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <div class="media-slot has-media" data-slot="hero">
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="assets/images/_hero-design-ref.jpg"
+            aria-hidden="true"
+          >
+            <source src="assets/images/_hero-design-ref.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <span class="hero-badge" data-i18n="hero.badge">For homes &amp; businesses in RTP</span>
+        <h1 data-i18n="hero.title" data-i18n-html>Pet laundry,<br />picked up and<br />handled.</h1>
+        <p class="subtitle" data-i18n="hero.subtitle">We wash the bulky, hairy stuff your machine can’t, in commercial machines built for it. Free pickup &amp; delivery included.</p>
+        <a class="hero-cta" href="https://maytag.custx.bubblepayportal.com/" target="_blank" rel="noopener noreferrer" data-i18n="hero.cta">Schedule a Pickup</a>
+      </div>
+    </section>
+
+    <!-- Audience -->
+    <section class="section" id="how-it-works" aria-label="Who we serve">
+      <div class="rail">
+        <div class="audience-grid">
+          <article class="audience-feature">
+            <figure class="audience-media">
+              <img src="assets/images/for-homes.png" alt="Woman holding a clean blanket next to her dog" width="720" height="960" />
+            </figure>
+            <div class="audience-copy">
+              <p class="label" data-i18n="audience.homeLabel">For homes</p>
+              <h3 data-i18n="audience.homeTitle">A Cleaner Spot For Your&nbsp;Pet</h3>
+              <p data-i18n="audience.homeBody">Dog beds, blankets, and bedding washed and delivered back fresh. Drop off, or we’ll come get&nbsp;it.</p>
+            </div>
+          </article>
+          <article class="audience-feature">
+            <figure class="audience-media">
+              <img src="assets/images/for-business.png" alt="Woman playing with dogs outdoors" width="720" height="960" />
+            </figure>
+            <div class="audience-copy">
+              <p class="label" data-i18n="audience.bizLabel">For businesses</p>
+              <h3 data-i18n="audience.bizTitle">Laundry, off your team’s&nbsp;plate</h3>
+              <p data-i18n="audience.bizBody">Groomers, daycares, kennels, and vets: your towels and bedding on a scheduled route, sanitized and back&nbsp;fast.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- For your home / what we wash -->
+    <section class="section home-items" aria-labelledby="items-heading">
+      <div class="rail">
+        <div class="section-header">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg>
+            <span data-i18n="items.eyebrow">For your home</span>
+          </p>
+          <h2 id="items-heading" data-i18n="items.title">Keep Your Washer for Your Clothes. We’ll Handle Your Pet’s.</h2>
+          <p data-i18n="items.sub">Pet beds, blankets, crate pads, and towels collect hair, odors, and dirt that are tough on home machines. Schedule a pickup, and we’ll clean them in commercial equipment before delivering everything back fresh.</p>
+        </div>
+        <div class="icon-grid" role="list">
+          <div class="icon-item" role="listitem">
+            <img class="icon-item-img" src="assets/images/pet-beds.svg" alt="" width="189" height="100" />
+            <span data-i18n="items.beds">Pet Beds</span>
+          </div>
+          <div class="icon-item" role="listitem">
+            <img class="icon-item-img" src="assets/images/crate-kennel-pads.svg" alt="" width="231" height="95" />
+            <span data-i18n="items.pads">Crate &amp; Kennel Pads</span>
+          </div>
+          <div class="icon-item" role="listitem">
+            <img class="icon-item-img" src="assets/images/blankets-throws.svg" alt="" width="188" height="100" />
+            <span data-i18n="items.blankets">Blankets &amp; Throws</span>
+          </div>
+          <div class="icon-item" role="listitem">
+            <img class="icon-item-img" src="assets/images/towels.svg" alt="" width="150" height="100" />
+            <span data-i18n="items.towels">Towels</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section scroll-mt" id="pricing" aria-labelledby="pricing-heading">
+      <div class="rail">
+        <div class="section-header">
+          <h2 id="pricing-heading" data-i18n="pricing.title">Pet Bed Pricing</h2>
+          <p data-i18n="pricing.sub">Fresh, clean pet beds made simple with per item pricing based on size. Drop off or ask about pickup and delivery.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card hoverable pricing-card">
+            <div class="media-slot has-media" data-slot="product-small">
+              <img src="assets/images/pet-bed-small.png" alt="Small pet bed with a puppy sleeping inside" width="640" height="420" />
+            </div>
+            <div class="card-body">
+              <span class="price">$20</span>
+              <h3 data-i18n="pricing.small">Small pet bed</h3>
+              <p data-i18n="pricing.smallSub">For small dogs and cats with compact beds that are easy to handle.</p>
+            </div>
+          </article>
+          <article class="card hoverable pricing-card">
+            <div class="media-slot has-media" data-slot="product-large">
+              <img src="assets/images/pet-bed-big.png" alt="Large pet bed with a dog resting inside" width="640" height="420" />
+            </div>
+            <div class="card-body">
+              <span class="price">$30</span>
+              <h3 data-i18n="pricing.large">Large pet bed</h3>
+              <p data-i18n="pricing.largeSub">For bigger beds that need a deeper, more thorough clean.</p>
+            </div>
+          </article>
+          <aside class="addons-card" aria-label="Additional charges">
+            <p data-i18n="pricing.disclaimer">Per-item pricing, paid at drop-off. Extra care may add a little depending on condition:</p>
+            <ul class="addons-list">
+              <li>
+                <span data-i18n="pricing.protein">Protein stains (urine, vomit)</span>
+                <span class="addon-price">+$5</span>
+              </li>
+              <li>
+                <span data-i18n="pricing.lightHair">Light hair</span>
+                <span class="addon-price">+$3</span>
+              </li>
+              <li>
+                <span data-i18n="pricing.heavyHair">Heavy hair</span>
+                <span class="addon-price">+$5</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="pricing-cta">
+          <a class="btn-primary" href="https://maytag.custx.bubblepayportal.com/" target="_blank" rel="noopener noreferrer" data-i18n="pricing.cta">Schedule a Pickup</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business / quote -->
+    <section class="section business" id="contact" aria-labelledby="business-heading">
+      <div class="rail">
+        <div class="section-header">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg>
+            <span data-i18n="business.eyebrow">For your business</span>
+          </p>
+          <h2 id="business-heading" data-i18n="business.title">Your staff should be with the animals. We’ll take care of the washing.</h2>
+          <p data-i18n="business.sub">We run the laundry for grooming salons, doggy daycares, boarding kennels, and vet clinics across the Triangle. Picked up on a schedule, sanitized in commercial machines, and back within 24–48 hours.</p>
+        </div>
+
+        <div class="business-bottom">
+          <div class="business-aside">
+            <div class="biz-icons" role="list">
+              <div class="biz-icon" role="listitem">
+                <img class="biz-icon-img" src="assets/images/groomers.svg" alt="" width="108" height="140" />
+                <span data-i18n="business.iconGroomers">Groomers</span>
+              </div>
+              <div class="biz-icon" role="listitem">
+                <img class="biz-icon-img" src="assets/images/daycare.svg" alt="" width="159" height="140" />
+                <span data-i18n="business.iconDaycare">Daycare</span>
+              </div>
+              <div class="biz-icon" role="listitem">
+                <img class="biz-icon-img" src="assets/images/clinic.svg" alt="" width="124" height="140" />
+                <span data-i18n="business.iconVet">Vet Clinics</span>
+              </div>
+              <div class="biz-icon" role="listitem">
+                <img class="biz-icon-img" src="assets/images/kennel.svg" alt="" width="139" height="140" />
+                <span data-i18n="business.iconKennels">Kennels</span>
+              </div>
+              <div class="biz-icon" role="listitem">
+                <img class="biz-icon-img" src="assets/images/salons.svg" alt="" width="130" height="140" />
+                <span data-i18n="business.iconSalons">Salons</span>
+              </div>
+            </div>
+
+            <div class="info-panels">
+              <div class="info-panel">
+                <h3 data-i18n="business.handleTitle">What we handle</h3>
+                <ul class="handle-list">
+                  <li data-i18n="business.handle1">Grooming towels</li>
+                  <li data-i18n="business.handle4">Smocks &amp; uniforms</li>
+                  <li data-i18n="business.handle2">Kennel &amp; crate bedding</li>
+                  <li data-i18n="business.handle5">Blankets &amp; throws</li>
+                  <li data-i18n="business.handle3">Floor &amp; kennel mats</li>
+                  <li data-i18n="business.handle6">Cage liners</li>
+                </ul>
+              </div>
+              <div class="info-panel">
+                <h3 data-i18n="business.pricingTitle">How pricing works</h3>
+                <p data-i18n="business.pricingBody">Accounts are priced by volume — flat weekly or by the pound, whichever fits your operation. Tell us your rough weekly load and we’ll quote it, first pickup free.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote-card">
+            <h3 data-i18n="business.quoteTitle">Request a Quote</h3>
+            <p data-i18n="business.quoteSub">Request a quote — we’ll follow up within one business day.</p>
+            <form class="form-grid" id="quoteForm" action="#" method="post" novalidate>
+              <div class="field-group">
+                <label class="field-label is-required" for="businessName" data-i18n="form.businessName">Business name</label>
+                <input class="field" id="businessName" name="businessName" type="text" placeholder="e.g. Oak City Grooming" data-i18n-placeholder="form.businessNamePh" required autocomplete="organization" />
+              </div>
+              <div class="form-row">
+                <div class="field-group">
+                  <span class="field-label is-required" id="bizTypeLabel" data-i18n="form.bizType">Type</span>
+                  <div class="combo" data-combo>
+                    <input type="hidden" id="bizType" name="bizType" value="Groomer" required />
+                    <button
+                      type="button"
+                      class="field combo-trigger"
+                      id="bizTypeTrigger"
+                      aria-haspopup="listbox"
+                      aria-expanded="false"
+                      aria-controls="bizTypePanel"
+                      aria-labelledby="bizTypeLabel"
+                    >
+                      <span class="combo-value" data-i18n="form.typeGroomer">Groomer</span>
+                      <span class="combo-caret" aria-hidden="true">
+                        <i class="ph ph-caret-down"></i>
+                        <i class="ph ph-caret-up"></i>
+                      </span>
+                    </button>
+                    <div class="combo-panel" id="bizTypePanel" role="listbox" aria-labelledby="bizTypeLabel" hidden>
+                      <button type="button" class="combo-option" role="option" data-value="Groomer" data-i18n="form.typeGroomer" aria-selected="true">Groomer</button>
+                      <button type="button" class="combo-option" role="option" data-value="Daycare" data-i18n="form.typeDaycare">Daycare</button>
+                      <button type="button" class="combo-option" role="option" data-value="Vet Clinic" data-i18n="form.typeVet">Vet Clinic</button>
+                      <button type="button" class="combo-option" role="option" data-value="Kennel" data-i18n="form.typeKennel">Kennel</button>
+                      <button type="button" class="combo-option" role="option" data-value="Salon" data-i18n="form.typeSalon">Salon</button>
+                      <div class="combo-add">
+                        <input
+                          type="text"
+                          id="bizTypeCustom"
+                          autocomplete="off"
+                          placeholder="e.g. Mobile pet spa"
+                          data-i18n-placeholder="form.bizTypeOtherPh"
+                          aria-label="Add custom business type"
+                        />
+                        <button type="button" class="combo-add-btn" id="bizTypeAdd" data-i18n="form.typeAdd">Add</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="weeklyLoad" data-i18n="form.weeklyLoad">Est. weekly load</label>
+                  <input class="field" id="weeklyLoad" name="weeklyLoad" type="text" placeholder="e.g. 40 lbs" data-i18n-placeholder="form.weeklyLoadPh" />
+                </div>
+              </div>
+              <div class="field-group">
+                <label class="field-label is-required" for="contactReach" data-i18n="form.contactReach">Email or phone</label>
+                <input class="field" id="contactReach" name="contactReach" type="text" placeholder="how should we reach you?" data-i18n-placeholder="form.contactReachPh" required autocomplete="email" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="thoughts" data-i18n="form.thoughts">Additional thoughts</label>
+                <textarea class="field" id="thoughts" name="thoughts" rows="4" placeholder="Anything else we should know?" data-i18n-placeholder="form.thoughtsPh"></textarea>
+              </div>
+              <div class="hooman-check">
+                <input type="hidden" id="hoomanVerified" name="hoomanVerified" value="false" required />
+                <p class="field-label is-required" data-i18n="form.hoomanLabel">Hooman check</p>
+                <button
+                  type="button"
+                  class="hooman-btn"
+                  id="hoomanBtn"
+                  aria-describedby="hoomanHint"
+                >
+                  <span data-i18n="form.hoomanIdle">Hold to prove you’re a Hooman</span>
+                </button>
+                <p class="hooman-hint" id="hoomanHint" data-i18n="form.hoomanHint">Press and hold for 3 seconds — no bots allowed in the laundry room.</p>
+              </div>
+              <p class="form-status" id="quoteStatus" hidden role="status" aria-live="polite"></p>
+              <button class="btn-primary" type="submit" id="quoteSubmit" data-i18n="business.quoteCta" disabled>Request a Quote</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust -->
+    <section class="section trust" aria-labelledby="trust-heading">
+      <div class="rail">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="trust.eyebrow">Why pet owners trust us</p>
+          <h2 id="trust-heading" data-i18n="trust.title" data-i18n-html>Happy Pet. Fresh &amp; Clean.<br />Without the Hassle.</h2>
+        </div>
+        <div class="trust-grid">
+          <div>
+            <div class="trust-points">
+              <article class="trust-point">
+                <h3 data-i18n="trust.p1Title">Commercial clean</h3>
+                <p data-i18n="trust.p1Body">Pro-grade cycles built for fur, dander, and stubborn odors — not a rinse-and-hope home load.</p>
+              </article>
+              <article class="trust-point">
+                <h3 data-i18n="trust.p2Title">Pickup &amp; delivery</h3>
+                <p data-i18n="trust.p2Body">Free pickup &amp; delivery available. Bag it, leave it, get it back clean.</p>
+              </article>
+              <article class="trust-point">
+                <h3 data-i18n="trust.p3Title">Pet-safe detergents</h3>
+                <p data-i18n="trust.p3Body">Gentle on skin and noses. Strong on smell — with high-temp wash to help eliminate allergens.</p>
+              </article>
+            </div>
+            <ul class="checklist" style="margin-top: 20px">
+              <li><span class="check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 4.5 9 10 3"/></svg></span><span data-i18n="trust.c1">Pet-safe detergents used</span></li>
+              <li><span class="check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 4.5 9 10 3"/></svg></span><span data-i18n="trust.c2">High-temp allergen wash</span></li>
+              <li><span class="check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 4.5 9 10 3"/></svg></span><span data-i18n="trust.c3">Pickup &amp; delivery available</span></li>
+              <li><span class="check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 4.5 9 10 3"/></svg></span><span data-i18n="trust.c4">Same care as wash &amp; fold</span></li>
+            </ul>
+          </div>
+          <div class="trust-media">
+            <div class="media-slot has-media" data-slot="trust">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                aria-label="Dog camera selfie"
+              >
+                <source src="assets/images/dog%20camera%20selfie%20.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="rail">
+        <div class="section-header">
+          <h2 id="faq-heading" data-i18n="faq.title">Common questions</h2>
+          <p data-i18n="faq.sub" data-i18n-html>Questions? Call <a href="tel:9842059506" style="color:var(--brand);font-weight:600">(984) 205-9506</a> or email <a href="mailto:help@maytaglaundromat.com" style="color:var(--brand);font-weight:600">help@maytaglaundromat.com</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-trigger">
+              <span data-i18n="faq.q1">How does pickup and delivery work?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-panel" data-i18n="faq.a1">Schedule online or call us. Drop off in store, or ask about free pickup and delivery. We’ll return items clean and ready for your pet.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-trigger">
+              <span data-i18n="faq.q2">What items do you wash?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-panel" data-i18n="faq.a2">Pet beds, bedding, blankets, throws, towels, and similar soft goods. Not sure? Call and we’ll confirm before you bring them in.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-trigger">
+              <span data-i18n="faq.q3">Why are there add-on charges?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-panel" data-i18n="faq.a3">Pricing may vary with condition. Protein stains, light hair, or heavy hair can require extra care — those add-ons are listed in the pricing table above.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-trigger">
+              <span data-i18n="faq.q4">Do you serve businesses?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-panel" data-i18n="faq.a4">Yes. Groomers, daycare, clinics, kennels, and salons can request a volume quote for recurring service.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-trigger">
+              <span data-i18n="faq.q5">Where are you located?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="faq-panel" data-i18n="faq.a5">15 Jones Franklin Rd, Raleigh, NC 27606. Open Mon–Sun, 5AM to 11PM.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing" aria-label="Final call to action">
+      <div class="closing-media">
+        <div class="media-slot has-media" data-slot="cta">
+          <img src="assets/images/footer%20img%20background.png" alt="" />
+        </div>
+      </div>
+      <div class="closing-content">
+        <h2 data-i18n="closing.title">More Fetch. Less Laundry.</h2>
+        <p data-i18n="closing.sub">For your home or your business — Maytag handles the pet laundry nobody else wants to.</p>
+        <a class="btn-primary" href="https://maytag.custx.bubblepayportal.com/" target="_blank" rel="noopener noreferrer" data-i18n="closing.cta">Schedule a Pickup</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="rail">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-logo" href="#top">
+            <img src="assets/images/logo-footer.svg" alt="Maytag Laundry" data-i18n-alt="header.logoAlt" />
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Raleigh's premier laundry service. Clean, modern facilities with the latest equipment.</p>
+          <a class="social" href="https://www.facebook.com/profile.php?id=61582250078677" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v8h4v-8h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg>
+          </a>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+          <ul>
+            <li><a href="#how-it-works" data-i18n="footer.pet">Pet Laundry</a></li>
+            <li><a href="#pricing" data-i18n="pricing.title">Pet Bed Pricing</a></li>
+            <li><a href="#contact" data-i18n="business.quoteTitle">Request a Quote</a></li>
+            <li><a href="#faq" data-i18n="faq.title">Common questions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.hoursTitle">Business Hours</h3>
+          <ul>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <a href="https://www.yelp.com/biz/maytag-coin-laundry-of-raleigh-raleigh-3" target="_blank" rel="noopener noreferrer" data-i18n="footer.hours">Mon-Sun, 5AM to 11PM</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.contactTitle">Contact Us</h3>
+          <ul>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <a href="https://www.google.com/maps?q=15+Jones+Franklin+Rd,+Raleigh,+NC+27606" target="_blank" rel="noopener noreferrer">15 Jones Franklin Rd,<br />Raleigh, NC 27606</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:9842059506">(984) 205-9506</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+        <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span>
+          <a href="#top" data-i18n="footer.maytag">Maytag Laundry</a>
+          |
+          <a href="#top" data-i18n="footer.terms">Terms &amp; Conditions</a>
+          |
+          <a href="#top" data-i18n="footer.privacy">Privacy Policy</a>
+          | <span data-i18n="footer.rights">All rights reserved.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/header.js"></script>
+  <script>
+    (function () {
+      if (window.MaytagHeader) window.MaytagHeader.mountHeader("#site-header-root");
+      if (window.MaytagI18n) window.MaytagI18n.applyLanguage(window.MaytagI18n.getLang());
+
+      const year = document.getElementById("year");
+      if (year) year.textContent = String(new Date().getFullYear());
+
+      document.querySelectorAll(".faq-item").forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (!item.open) return;
+          document.querySelectorAll(".faq-item").forEach((other) => {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+
+      (function initBizTypeCombo() {
+        const combo = document.querySelector("[data-combo]");
+        if (!combo) return;
+        const trigger = document.getElementById("bizTypeTrigger");
+        const panel = document.getElementById("bizTypePanel");
+        const hidden = document.getElementById("bizType");
+        const valueEl = trigger && trigger.querySelector(".combo-value");
+        const customInput = document.getElementById("bizTypeCustom");
+        const addBtn = document.getElementById("bizTypeAdd");
+        if (!trigger || !panel || !hidden || !valueEl) return;
+
+        const t = (key, fallback) =>
+          (window.MaytagI18n && window.MaytagI18n.t(key)) || fallback;
+
+        function setOpen(open) {
+          combo.classList.toggle("is-open", open);
+          panel.hidden = !open;
+          trigger.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+
+        function selectValue(value, label, { close = true, focusTrigger = true } = {}) {
+          hidden.value = value;
+          valueEl.textContent = label;
+          valueEl.classList.toggle("is-placeholder", !value);
+          if (value === "Groomer") {
+            valueEl.setAttribute("data-i18n", "form.typeGroomer");
+          } else {
+            valueEl.removeAttribute("data-i18n");
+          }
+          panel.querySelectorAll(".combo-option").forEach((opt) => {
+            opt.setAttribute("aria-selected", opt.dataset.value === value ? "true" : "false");
+          });
+          if (close) setOpen(false);
+          if (focusTrigger) trigger.focus();
+        }
+
+        // Default: Groomer
+        selectValue("Groomer", t("form.typeGroomer", "Groomer"), {
+          close: false,
+          focusTrigger: false,
+        });
+
+        trigger.addEventListener("click", () => setOpen(panel.hidden));
+
+        panel.querySelectorAll(".combo-option").forEach((opt) => {
+          opt.addEventListener("click", () => {
+            selectValue(opt.dataset.value || "", opt.textContent.trim());
+          });
+        });
+
+        function addCustom() {
+          const custom = (customInput && customInput.value || "").trim();
+          if (!custom) {
+            customInput && customInput.focus();
+            return;
+          }
+          selectValue(custom, custom);
+          customInput.value = "";
+        }
+
+        if (addBtn) addBtn.addEventListener("click", addCustom);
+        if (customInput) {
+          customInput.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              addCustom();
+            }
+          });
+        }
+
+        document.addEventListener("click", (e) => {
+          if (!combo.contains(e.target)) setOpen(false);
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") setOpen(false);
+        });
+        document.addEventListener("maytag:langchange", () => {
+          if (hidden.value === "Groomer") {
+            valueEl.textContent = t("form.typeGroomer", "Groomer");
+            valueEl.setAttribute("data-i18n", "form.typeGroomer");
+          } else if (!hidden.value) {
+            valueEl.textContent = t("form.bizTypePh", "Select type");
+            valueEl.classList.add("is-placeholder");
+            valueEl.setAttribute("data-i18n", "form.bizTypePh");
+          }
+        });
+      })();
+
+      (function initHoomanCheck() {
+        const form = document.getElementById("quoteForm");
+        const btn = document.getElementById("hoomanBtn");
+        const label = btn && btn.querySelector("span");
+        const hint = document.getElementById("hoomanHint");
+        const verified = document.getElementById("hoomanVerified");
+        const submit = document.getElementById("quoteSubmit");
+        if (!form || !btn || !label || !verified || !submit) return;
+
+        const HOLD_MS = 3000;
+        let timer = null;
+        let startedAt = 0;
+        let raf = 0;
+
+        const t = (key, fallback) =>
+          (window.MaytagI18n && window.MaytagI18n.t(key)) || fallback;
+
+        function setLabel(key, fallback) {
+          label.setAttribute("data-i18n", key);
+          label.textContent = t(key, fallback);
+        }
+
+        function setProgress(pct) {
+          btn.style.setProperty("--hooman-progress", `${Math.max(0, Math.min(100, pct))}%`);
+        }
+
+        function markVerified() {
+          verified.value = "true";
+          btn.classList.remove("is-holding");
+          btn.classList.add("is-verified");
+          setProgress(100);
+          setLabel("form.hoomanDone", "Verified Hooman ✓");
+          if (hint) {
+            hint.classList.remove("is-error");
+            hint.setAttribute("data-i18n", "form.hoomanHint");
+            hint.textContent = t(
+              "form.hoomanHint",
+              "Press and hold for 3 seconds — no bots allowed in the laundry room."
+            );
+          }
+          submit.disabled = false;
+        }
+
+        function resetHold() {
+          if (timer) {
+            clearTimeout(timer);
+            timer = null;
+          }
+          if (raf) {
+            cancelAnimationFrame(raf);
+            raf = 0;
+          }
+          if (verified.value === "true") return;
+          btn.classList.remove("is-holding");
+          setProgress(0);
+          setLabel("form.hoomanIdle", "Hold to prove you’re a Hooman");
+        }
+
+        function tick() {
+          if (!startedAt || verified.value === "true") return;
+          const elapsed = Date.now() - startedAt;
+          setProgress((elapsed / HOLD_MS) * 100);
+          if (elapsed < HOLD_MS) raf = requestAnimationFrame(tick);
+        }
+
+        function startHold(e) {
+          if (verified.value === "true") return;
+          e.preventDefault();
+          startedAt = Date.now();
+          btn.classList.add("is-holding");
+          setLabel("form.hoomanHolding", "Almost there, Hooman…");
+          setProgress(0);
+          raf = requestAnimationFrame(tick);
+          timer = setTimeout(markVerified, HOLD_MS);
+        }
+
+        function endHold() {
+          if (verified.value === "true") return;
+          resetHold();
+        }
+
+        btn.addEventListener("pointerdown", startHold);
+        btn.addEventListener("pointerup", endHold);
+        btn.addEventListener("pointerleave", endHold);
+        btn.addEventListener("pointercancel", endHold);
+        btn.addEventListener("keydown", (e) => {
+          if (e.key === " " || e.key === "Enter") startHold(e);
+        });
+        btn.addEventListener("keyup", (e) => {
+          if (e.key === " " || e.key === "Enter") endHold();
+        });
+
+        document.addEventListener("maytag:langchange", () => {
+          if (verified.value === "true") {
+            setLabel("form.hoomanDone", "Verified Hooman ✓");
+          } else if (btn.classList.contains("is-holding")) {
+            setLabel("form.hoomanHolding", "Almost there, Hooman…");
+          } else {
+            setLabel("form.hoomanIdle", "Hold to prove you’re a Hooman");
+          }
+        });
+
+        const statusEl = document.getElementById("quoteStatus");
+
+        function setStatus(type, message) {
+          if (!statusEl) return;
+          statusEl.hidden = !message;
+          statusEl.textContent = message || "";
+          statusEl.classList.toggle("is-error", type === "error");
+          statusEl.classList.toggle("is-success", type === "success");
+        }
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const name = (document.getElementById("businessName")?.value || "").trim();
+          const type = (document.getElementById("bizType")?.value || "").trim();
+          const reach = (document.getElementById("contactReach")?.value || "").trim();
+          const weeklyLoad = (document.getElementById("weeklyLoad")?.value || "").trim();
+          const thoughts = (document.getElementById("thoughts")?.value || "").trim();
+
+          if (!name || !type || !reach) {
+            setStatus(
+              "error",
+              t("form.requiredFields", "Please fill in business name, type, and email or phone.")
+            );
+            if (hint) {
+              hint.classList.add("is-error");
+              hint.textContent = t(
+                "form.requiredFields",
+                "Please fill in business name, type, and email or phone."
+              );
+            }
+            if (!name) document.getElementById("businessName")?.focus();
+            else if (!reach) document.getElementById("contactReach")?.focus();
+            return;
+          }
+
+          if (verified.value !== "true") {
+            setStatus(
+              "error",
+              t("form.hoomanRequired", "Hold the Hooman button for 3 seconds to continue.")
+            );
+            if (hint) {
+              hint.classList.add("is-error");
+              hint.setAttribute("data-i18n", "form.hoomanRequired");
+              hint.textContent = t(
+                "form.hoomanRequired",
+                "Hold the Hooman button for 3 seconds to continue."
+              );
+            }
+            btn.focus();
+            return;
+          }
+
+          submit.disabled = true;
+          setStatus("default", t("form.sending", "Sending your quote request…"));
+
+          try {
+            const res = await fetch("/api/quote", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                businessName: name,
+                bizType: type,
+                weeklyLoad,
+                contactReach: reach,
+                thoughts,
+                hoomanVerified: true,
+              }),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || !data.ok) {
+              throw new Error(data.error || "Request failed");
+            }
+            setStatus(
+              "success",
+              t("form.success", "Got it — we’ll follow up within one business day.")
+            );
+            form.reset();
+            verified.value = "false";
+            btn.classList.remove("is-verified", "is-holding");
+            setProgress(0);
+            setLabel("form.hoomanIdle", "Hold to prove you’re a Hooman");
+            // Restore default type after reset
+            const comboHidden = document.getElementById("bizType");
+            const comboValue = document.querySelector("#bizTypeTrigger .combo-value");
+            if (comboHidden && comboValue) {
+              comboHidden.value = "Groomer";
+              comboValue.textContent = t("form.typeGroomer", "Groomer");
+              comboValue.classList.remove("is-placeholder");
+              comboValue.setAttribute("data-i18n", "form.typeGroomer");
+            }
+            submit.disabled = true;
+          } catch (err) {
+            setStatus(
+              "error",
+              t(
+                "form.error",
+                "Something went wrong sending your request. Please try again or call us."
+              )
+            );
+            submit.disabled = false;
+          }
+        });
+      })();
+
+      window.mountMedia = function mountMedia(selector, { image, video, alt = "" } = {}) {
+        const slot = document.querySelector(selector);
+        if (!slot) return;
+        slot.innerHTML = "";
+        if (video) {
+          const v = document.createElement("video");
+          v.autoplay = true;
+          v.muted = true;
+          v.loop = true;
+          v.playsInline = true;
+          if (image) v.poster = image;
+          const source = document.createElement("source");
+          source.src = video;
+          source.type = "video/mp4";
+          v.appendChild(source);
+          slot.appendChild(v);
+        } else if (image) {
+          const img = document.createElement("img");
+          img.src = image;
+          img.alt = alt;
+          slot.appendChild(img);
+        }
+        slot.classList.add("has-media");
+      };
+    })();
+  </script>
+</body>
+</html>
