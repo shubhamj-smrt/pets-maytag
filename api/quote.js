@@ -49,24 +49,14 @@ function buildSlackPayload(data) {
     .filter(Boolean)
     .join("\n");
 
-  const fields = [
-    {
-      type: "mrkdwn",
-      text: `*Business*\n${escapeMrkdwn(data.businessName)}`,
-    },
-    {
-      type: "mrkdwn",
-      text: `*Type*\n${escapeMrkdwn(data.bizType)}`,
-    },
-    {
-      type: "mrkdwn",
-      text: `*Est. weekly load*\n${escapeMrkdwn(data.weeklyLoad || "—")}`,
-    },
-    {
-      type: "mrkdwn",
-      text: `*Email / phone*\n${escapeMrkdwn(data.contactReach)}`,
-    },
-  ];
+  // One field per line (Slack `fields` renders a 2-column grid — avoid it for scanning)
+  const detailsText = [
+    `*Business*\n${escapeMrkdwn(data.businessName)}`,
+    `*Type*\n${escapeMrkdwn(data.bizType)}`,
+    `*Est. weekly load*\n${escapeMrkdwn(data.weeklyLoad || "—")}`,
+    `*Email / phone*\n${escapeMrkdwn(data.contactReach)}`,
+    `*Additional thoughts*\n${escapeMrkdwn(data.thoughts || "—")}`,
+  ].join("\n\n");
 
   const blocks = [
     {
@@ -92,13 +82,9 @@ function buildSlackPayload(data) {
   blocks.push(
     {
       type: "section",
-      fields,
-    },
-    {
-      type: "section",
       text: {
         type: "mrkdwn",
-        text: `*Additional thoughts*\n${escapeMrkdwn(data.thoughts || "—")}`,
+        text: detailsText,
       },
     },
     {
