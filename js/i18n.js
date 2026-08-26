@@ -23,6 +23,7 @@
       "hero.subtitle":
         "We wash the bulky, hairy stuff your machine can’t, in commercial machines built for it. Free pickup & delivery\u00A0included.",
       "hero.cta": "Schedule a Pickup",
+      "hero.ctaSecondary": "View Main Site",
 
       "audience.homeLabel": "For homes",
       "audience.homeTitle": "A Cleaner Spot For Your\u00A0Pet",
@@ -184,6 +185,7 @@
       "hero.subtitle":
         "Lavamos lo voluminoso y peludo que su máquina no puede, en equipos comerciales hechos para eso. Recogida y entrega gratis incluidas.",
       "hero.cta": "Programar una recolección",
+      "hero.ctaSecondary": "Ver sitio principal",
 
       "audience.homeLabel": "Para hogares",
       "audience.homeTitle": "Un Lugar Más Limpio Para Su\u00A0Mascota",
